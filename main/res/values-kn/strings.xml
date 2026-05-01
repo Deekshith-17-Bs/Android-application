@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ನಿಮ್ಮ-ಗುರು (Nimma-Guru)</string>
+    <string name="guru_profile">ಗುರು ಪ್ರೊಫೈಲ್</string>
+    <string name="search_mentor">ಗುರುವನ್ನು ಹುಡುಕಿ</string>
+    <string name="class_calendar">ತರಗತಿ ಕ್ಯಾಲೆಂಡರ್</string>
+    <string name="wall_of_fame">ಗೌರವ ಪಟ್ಟಿ</string>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Nimma-Guru</string>
+    <string name="guru_profile">Guru Profile</string>
+    <string name="search_mentor">Search Mentors</string>
+    <string name="class_calendar">Class Calendar</string>
+    <string name="wall_of_fame">Wall of Fame</string>
+</resources>
